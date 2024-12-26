@@ -11,7 +11,7 @@ Ce guide vous accompagne pour démarrer avec l'utilitaire de gestion de tests é
   ```bash
   npm install
   ```
-- **Dossier des examens** : Un répertoire `./examens` doit contenir vos fichiers GIFT pour être utilisés par l’application.
+- **Dossier des examens** : Un répertoire `./examens` doit contenir un fichier GIFT qui est présent pour vous permettre de tester les fonctionnalités de l'application.
 
 ---
 
@@ -23,7 +23,21 @@ Pour lancer l’utilitaire, utilisez la commande suivante :
 node main.js
 ```
 
-Une fois lancé, un menu interactif vous guidera à travers les différentes fonctionnalités.
+Une fois lancé, un menu interactif vous guidera à travers les différentes fonctionnalités. Il vous suffit d'indiquer le numéro de l'option que vous souhaitez utiliser. 
+
+```
+--- Menu Principal ---
+1. Rechercher une question
+2. Créer un examen
+3. S'identifier
+4. Simuler la passation d'un examen
+5. Comparer le profil d'un examen
+6. Dresser le profil d'un examen
+7. Quitter
+
+Choisissez une option : 
+```
+
 
 ---
 
@@ -31,13 +45,28 @@ Une fois lancé, un menu interactif vous guidera à travers les différentes fon
 
 ### 1. **Recherche et Visualisation de Questions**
 
-- Naviguez vers l’option "Rechercher une question dans la banque de questions".
-- Entrez des critères de recherche tels que des mots-clés ou des types de questions.
-- Visualisez les résultats et choisissez les questions à inclure dans votre examen.
+- Naviguez vers l’option "Rechercher une question" en indiquant 1. 
+- Entrez des critères de recherche (en indiquant le numéro) de votre question tels que des mots-clés, des types de questions ou même afficher la liste de toutes les questions.
+```
+Choisissez une option : 1
+
+--- Recherche de questions ---
+1. Mot-clé (par exemple : 'Mathématiques')
+2. Type de question (Choix Multiple, Vrai/Faux, Correspondance, Mot Manquant, Numerique, Question Ouverte)
+3. Afficher toutes les questions
+```
+
+- Visualisez les résultats et choisissez si vous voulez inclure la question dans votre examen en indiquant _oui_ ou _non_
+
+```
+Voulez-vous ajouter cette question à l'examen ? (oui/non) : oui
+
+Question ajoutée à l'examen !
+```
 
 ### 2. **Création d’un Fichier GIFT**
 
-- Accédez à l’option "Créer un examen".
+- Accédez à l’option "Créer un examen" en indiquant 2. 
 - Sélectionnez les questions préalablement recherchées.
 - Sauvegardez l’examen au format GIFT dans le répertoire d’exportation.
 
