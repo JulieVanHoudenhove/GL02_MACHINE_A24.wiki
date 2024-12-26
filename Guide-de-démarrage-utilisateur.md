@@ -96,7 +96,9 @@ Votre examen ne contient pas entre 15 et 20 questions, veuillez corriger cela. A
 ```
 
 - Accédez à l’option "Créer un examen" en indiquant 2. La vérification de la conformité des données pour la création de l'examen se fait automatiquement.
-- Sauvegardez l’examen au format GIFT dans le répertoire d’exportation.
+- Vous pouvez choisir le nom du fichier et la sauvegarde de l’examen au format GIFT dans le répertoire d’exportation ( le répertoire examens) est automatique. 
+
+<img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
 
 ### 3. **Simulation d’Examen**
 
