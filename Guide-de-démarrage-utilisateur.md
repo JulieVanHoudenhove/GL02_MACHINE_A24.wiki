@@ -129,11 +129,53 @@ La fiche contact a été générée avec succès.
 ### 4. **Simulation d’Examen**
 ---
 
-- Choisissez "Simuler la passation d’un examen" en indiquant 3.
+- Choisissez "Simuler la passation d’un examen" en indiquant 4.
+- Chargez un fichier GIFT en indiquant son chemin 
+- Répondez aux questions
+
+```
+--- Menu Principal ---
+1. Rechercher une question
+2. Créer un examen
+3. S'identifier
+4. Simuler la passation d'un examen
+5. Comparer le profil d'un examen
+6. Dresser le profil d'un examen
+7. Quitter
+
+Choisissez une option : 4
+
+Entrez le chemin du fichier d'examen à passer (./examens/nomFichier.gift) : ./examens/exam1.gift
+
+--- Passation de l'examen ---
+Veuillez répondre aux questions suivantes par le numéro quand il est indiqué:
+
+Question 1
+Combien font 7 multiplié par 6 ?
+
+Votre réponse : 42
+✅ Bonne réponse !
+
+Question 2: La Terre est-elle ronde ?
+
+Veuillez choisir la bonne réponse :
+1. TRUE
+2. FALSE
+
+Votre réponse : True
+❌ Mauvaise réponse. La bonne réponse était : TRUE
 ```
 
-- Chargez un fichier GIFT et passez à la simulation des questions.
-- Répondez aux questions et consultez le bilan à la fin de la simulation.
+- Consultez le bilan à la fin de la simulation.
+
+Par exemple, 
+```
+--- Bilan des réponses ---
+Bonnes réponses : 9
+Mauvaises réponses : 6
+Score obtenu : 60.00%
+```
+
 
 ### 5. **Vérification de Validité d’un Examen**
 
