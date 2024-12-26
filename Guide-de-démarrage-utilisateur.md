@@ -103,18 +103,44 @@ _Extrait d'une génération de fichier GIFT_
 
 <img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
 
-### 3. **Simulation d’Examen**
+### 3. S'identifier 
+---
+- Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant 3. 
+- Complétez les champs avec les informations que vous souhaitez. Il faut faire attention à bien rentrer les données de manière valide, sous le bon format. 
 
-- Choisissez "Simuler la passation d’un examen".
+Exemple d'utilisation : 
+
+```
+Choisissez une option : 3
+Entrez votre nom : Johnson
+Entrez votre prénom : Mia
+Entrez votre email : mia.johnson@utt.fr
+Entrez votre téléphone professionnel sous format +33 : 0102030405
+Le numéro de téléphone professionnel est invalide. Il doit commencer par +33 et être suivi de 9 chiffres.
+Entrez votre téléphone professionnel sous format +33 : +33123456789
+Entrez votre téléphone personnel : 0601020304
+Entrez votre adresse personnelle (format : rue;code postal;ville;pays) : rue de la plage; 10900; Mesnil Saint Père; France
+Entrez le lieu de travail : LA PAILLOTTE
+Entrez votre numéro de bureau : 2
+Entrez le chemin où sauvegarder la fiche contact (ex : ./contact.vcf) : ./contact.vcf
+La fiche contact a été générée avec succès.
+```
+
+### 4. **Simulation d’Examen**
+---
+
+- Choisissez "Simuler la passation d’un examen" en indiquant 3.
+```
+
 - Chargez un fichier GIFT et passez à la simulation des questions.
 - Répondez aux questions et consultez le bilan à la fin de la simulation.
 
-### 4. **Vérification de Validité d’un Examen**
+### 5. **Vérification de Validité d’un Examen**
 
 - Lancez "Vérifier la validité des questions".
 - Le système identifiera les erreurs telles que des questions dupliquées ou un nombre incorrect de questions.
 
-### 5. **Comparaison de Profils d’Examen**
+### 6. **Comparaison de Profils d’Examen**
 
 - Utilisez "Comparer le profil d’un examen".
 - Sélectionnez jusqu’à 3 fichiers de référence pour comparer les types de questions.
@@ -122,11 +148,5 @@ _Extrait d'une génération de fichier GIFT_
 
 ---
 
-## Exemple d'Utilisation
 
-Pour créer un examen :
-
-1. Recherchez des questions pertinentes.
-2. Ajoutez-les à votre sélection.
-3. Utilisez l’option "Créer un examen" pour générer un fichier GIFT.
 
