@@ -12,6 +12,10 @@ Le projet répond aux besoins exprimés par le SRYEM, dans le cadre de :
 - L’accompagnement des enseignants : Faciliter l’adoption du format GIFT, un standard reconnu pour les évaluations en ligne.
 - L’amélioration de la gestion des examens : Centraliser la création, la validation et la simulation des tests d'évaluation.
 
+## Sommaire
+- guide de démarrage utilisateur 
+- guide de démarrage et de maintenance 
+
 ## Équipe du Projet
 
 Ce projet a été conçu et développé par :
