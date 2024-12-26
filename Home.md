@@ -8,13 +8,13 @@ Cet utilitaire offre une solution efficace pour la conception, la gestion et la 
 ## Objectifs
 
 Le projet répond aux besoins exprimés par le SRYEM, dans le cadre de :
-- La transformation numérique : Proposer des outils modernes adaptés aux nouveaux moyens d’évaluation informatique.
-- L’accompagnement des enseignants : Faciliter l’adoption du format GIFT, un standard reconnu pour les évaluations en ligne.
-- L’amélioration de la gestion des examens : Centraliser la création, la validation et la simulation des tests d'évaluation.
+- **La transformation numérique** : Proposer des outils modernes adaptés aux nouveaux moyens d’évaluation informatique.
+- **L’accompagnement des enseignants** : Faciliter l’adoption du format GIFT, un standard reconnu pour les évaluations en ligne.
+- **L’amélioration de la gestion des examens** : Centraliser la création, la validation et la simulation des tests d'évaluation.
 
 ## Sommaire
-- guide de démarrage utilisateur 
-- guide de démarrage et de maintenance 
+- Guide de démarrage utilisateur 
+- Guide de développement et de maintenance 
 
 ## Équipe du Projet
 
@@ -22,4 +22,5 @@ Ce projet a été conçu et développé par :
 * Julie Van Houdenhove
 * Théo Torreilles
 * Lucie Guérin
+
 Session : Automne 2024
