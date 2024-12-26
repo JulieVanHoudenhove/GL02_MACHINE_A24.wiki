@@ -44,6 +44,7 @@ Choisissez une option :
 ## Fonctionnalités Principales
 
 ### 1. **Recherche et Visualisation de Questions**
+---
 
 - Naviguez vers l’option "Rechercher une question" en indiquant 1. 
 - Entrez des critères de recherche (en indiquant le numéro) de votre question tels que des mots-clés, des types de questions ou même afficher la liste de toutes les questions.
@@ -78,7 +79,7 @@ Question ajoutée à l'examen !
 ```
 
 ### 2. **Création d’un Fichier GIFT**
-
+---
 **Pré requis** : Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant : 
 ```
 --- Menu Principal ---
@@ -97,6 +98,8 @@ Votre examen ne contient pas entre 15 et 20 questions, veuillez corriger cela. A
 
 - Accédez à l’option "Créer un examen" en indiquant 2. La vérification de la conformité des données pour la création de l'examen se fait automatiquement.
 - Vous pouvez choisir le nom du fichier et la sauvegarde de l’examen au format GIFT dans le répertoire d’exportation ( le répertoire examens) est automatique. 
+
+_Extrait d'une génération de fichier GIFT_
 
 <img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
 
