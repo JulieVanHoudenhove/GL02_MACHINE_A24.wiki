@@ -2,7 +2,6 @@
 
 Ce guide vous accompagne pour démarrer avec l'utilitaire de gestion de tests éducatifs SRYEM. Vous y trouverez des exemples d'utilisation des principales fonctions offertes par le logiciel.
 
----
 
 ## Prérequis
 
@@ -13,7 +12,6 @@ Ce guide vous accompagne pour démarrer avec l'utilitaire de gestion de tests é
   ```
 - **Dossier des examens** : Un répertoire `./examens` doit contenir un fichier GIFT qui est présent pour vous permettre de tester les fonctionnalités de l'application.
 
----
 
 ## Lancer l’Application
 
@@ -103,7 +101,7 @@ _Extrait d'une génération de fichier GIFT_
 <img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
 
 ## 3. S'identifier 
----
+
 - Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant 3. 
 - Complétez les champs avec les informations que vous souhaitez. Il faut faire attention à bien rentrer les données de manière valide, sous le bon format. 
 
@@ -205,7 +203,7 @@ Nombre de questions question ouverte identique.
 ```
 
 
-## 6. **Dresser le profil d'un examen **
+## 6. **Dresser le profil d'un examen**
 
 - Pour savoir la répartition des questions dans un examen ( vrai/faux, correspondances...) indiquez le n°6 sur le logiciel. 
 - Entrez le chemin de l'examen pour lequel vous voulez connaitre le profil. 
