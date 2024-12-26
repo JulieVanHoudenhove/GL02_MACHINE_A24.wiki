@@ -41,10 +41,9 @@ Choisissez une option :
 
 ---
 
-## Fonctionnalités Principales
+# Fonctionnalités Principales
 
-### 1. **Recherche et Visualisation de Questions**
----
+## 1. **Recherche et Visualisation de Questions**
 
 - Naviguez vers l’option "Rechercher une question" en indiquant 1. 
 - Entrez des critères de recherche (en indiquant le numéro) de votre question tels que des mots-clés, des types de questions ou même afficher la liste de toutes les questions.
@@ -78,8 +77,8 @@ Voulez-vous ajouter cette question à l'examen ? (oui/non) : oui
 Question ajoutée à l'examen !
 ```
 
-### 2. **Création d’un Fichier GIFT**
----
+## 2. **Création d’un Fichier GIFT**
+
 **Pré requis** : Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant : 
 ```
 --- Menu Principal ---
@@ -103,7 +102,7 @@ _Extrait d'une génération de fichier GIFT_
 
 <img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
 
-### 3. S'identifier 
+## 3. S'identifier 
 ---
 - Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant 3. 
 - Complétez les champs avec les informations que vous souhaitez. Il faut faire attention à bien rentrer les données de manière valide, sous le bon format. 
@@ -126,8 +125,7 @@ Entrez le chemin où sauvegarder la fiche contact (ex : ./contact.vcf) : ./conta
 La fiche contact a été générée avec succès.
 ```
 
-### 4. **Simulation d’Examen**
----
+## 4. **Simulation d’Examen**
 
 - Choisissez "Simuler la passation d’un examen" en indiquant 4.
 - Chargez un fichier GIFT en indiquant son chemin 
@@ -176,17 +174,47 @@ Mauvaises réponses : 6
 Score obtenu : 60.00%
 ```
 
-
-### 5. **Vérification de Validité d’un Examen**
-
-- Lancez "Vérifier la validité des questions".
-- Le système identifiera les erreurs telles que des questions dupliquées ou un nombre incorrect de questions.
-
-### 6. **Comparaison de Profils d’Examen**
+## 5. **Comparaison de Profils d’Examen**
 
 - Utilisez "Comparer le profil d’un examen".
 - Sélectionnez jusqu’à 3 fichiers de référence pour comparer les types de questions.
 - Visualisez un rapport et un graphique d’analyse.
+
+```
+
+Choisissez une option : 5
+
+--- Comparer le profil d'un examen ---
+1. exam1
+2. exam2
+3. examen
+
+Choisissez un examen à comparer (numéro) : 2
+
+Examen sélectionné : exam2
+Entrez les chemins des fichiers GIFT de référence (séparés par des virgules) : examens/exam1.gift
+
+--- Rapport de comparaison ---
+L'examen sélectionné contient 4 choix multiples de moins que la référence.
+L'examen sélectionné contient 3 vrai faux de plus que la référence.
+L'examen sélectionné contient 1 correspondance de plus que la référence.
+Nombre de questions mot manquant identique.
+Nombre de questions numerique identique.
+Nombre de questions question ouverte identique.
+
+```
+
+
+## 6. **Dresser le profil d'un examen **
+
+- Pour savoir la répartition des questions dans un examen ( vrai/faux, correspondances...) indiquez le n°6 sur le logiciel. 
+- Entrez le chemin de l'examen pour lequel vous voulez connaitre le profil. 
+- Observez le résultat.
+
+_Exemple d'utilisation avec le fichier ./examens/exam2.gift_ 
+
+<img width="1010" alt="Capture d’écran 2024-12-26 à 18 54 11" src="https://github.com/user-attachments/assets/c6e7806f-8213-4a73-bd06-46a57d0a185a" />
+
 
 ---
 
