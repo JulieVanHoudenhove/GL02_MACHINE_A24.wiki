@@ -54,6 +54,19 @@ Choisissez une option : 1
 1. Mot-clé (par exemple : 'Mathématiques')
 2. Type de question (Choix Multiple, Vrai/Faux, Correspondance, Mot Manquant, Numerique, Question Ouverte)
 3. Afficher toutes les questions
+
+Entrez le numéro de votre choix : 1
+Entrez un mot-clé pour rechercher : Mathématiques
+1. Question 18 (Type : Vrai/Faux)
+
+Entrez le numéro pour voir les détails ou 'exit' pour revenir : 1
+
+--- Détails de la question ---
+::Question 18::Les mathématiques sont amusantes ? {
+TRUE
+FALSE
+}
+
 ```
 
 - Visualisez les résultats et choisissez si vous voulez inclure la question dans votre examen en indiquant _oui_ ou _non_
