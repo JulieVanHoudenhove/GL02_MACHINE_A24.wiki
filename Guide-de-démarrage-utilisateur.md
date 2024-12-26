@@ -79,8 +79,23 @@ Question ajoutée à l'examen !
 
 ### 2. **Création d’un Fichier GIFT**
 
-- Accédez à l’option "Créer un examen" en indiquant 2. 
-- Sélectionnez les questions préalablement recherchées.
+**Pré requis** : Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant : 
+```
+--- Menu Principal ---
+1. Rechercher une question
+2. Créer un examen
+3. S'identifier
+4. Simuler la passation d'un examen
+5. Comparer le profil d'un examen
+6. Dresser le profil d'un examen
+7. Quitter
+
+Choisissez une option : 2
+
+Votre examen ne contient pas entre 15 et 20 questions, veuillez corriger cela. Actuellement : 2
+```
+
+- Accédez à l’option "Créer un examen" en indiquant 2. La vérification de la conformité des données pour la création de l'examen se fait automatiquement.
 - Sauvegardez l’examen au format GIFT dans le répertoire d’exportation.
 
 ### 3. **Simulation d’Examen**
