@@ -1,4 +1,4 @@
-# Guide de Développement et Maintenance
+# Guide destiné aux développeurs
 
 Ce guide décrit l’organisation du code et propose des pistes d’évolution pour le logiciel.
 
