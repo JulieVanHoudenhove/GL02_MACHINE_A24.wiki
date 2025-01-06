@@ -227,3 +227,5 @@ _Exemple d'utilisation avec le fichier `./examens/exam2.gift`_
 <img width="1010" alt="Capture d’écran 2024-12-26 à 18 54 11" src="https://github.com/user-attachments/assets/c6e7806f-8213-4a73-bd06-46a57d0a185a" />
 
 ---
+
+**Session :** GL02 Automne 2024 - Hackers
