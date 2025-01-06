@@ -1,5 +1,12 @@
 # Accueil Wiki - Gestion de Tests pour le SRYEM
 
+## Sommaire
+
+- [Accueil du wiki](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki) (ici)
+- [Guide de démarrage utilisateur](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-de-d%C3%A9marrage-utilisateur)
+- [Guide de développement et de maintenance](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-destin%C3%A9-aux-d%C3%A9veloppeurs)
+- [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link)
+
 ## Présentation du Projet
 
 Le SRYEM (Sealand Republic Youth Education Ministry) s'engage dans une transformation numérique de la pédagogie de son principal établissement d'éducation secondaire. Dans ce cadre, ce projet vise à développer un utilitaire en invite de commande permettant aux enseignants de créer, gérer, et valider des tests d’évaluation au format GIFT.
@@ -18,14 +25,7 @@ Le projet répond aux besoins exprimés par le SRYEM, dans le cadre de :
 2. **Création d'Examens :** Sélection manuelle avec vérification automatique et export au format GIFT.
 3. **Identification :** Création de fiches contact et export au format VCard.
 4. **Simulation d'Examens :** Test, évaluation et score.
-5. **Analyse de Profils d'Examens :** Statistiques et graphiques pour une analyse détaillée.
-
-## Sommaire
-
-- [Accueil du wiki](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki) (ici)
-- [Guide de démarrage utilisateur](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-de-d%C3%A9marrage-utilisateur)
-- [Guide de développement et de maintenance](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-destin%C3%A9-aux-d%C3%A9veloppeurs)
-- [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link)
+5. **Comparaison de Profils d’Examens & Dresser le Profil d'un Examen :** Statistiques et graphiques pour une analyse détaillée.
 
 ## Équipe du Projet
 
@@ -35,4 +35,4 @@ Ce projet a été conçu et développé par :
 * Lucie Guérin
 Sur la base du travail initial disponible sur le [dépôt original](https://github.com/SAMY-EH/GL02_MACHINE_A24)
 
-**Session :** Automne 2024
+**Session :** GL02 Automne 2024 - Hackers
