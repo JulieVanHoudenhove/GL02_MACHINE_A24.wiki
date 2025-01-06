@@ -22,8 +22,9 @@ Le projet répond aux besoins exprimés par le SRYEM, dans le cadre de :
 
 ## Sommaire
 
-- Guide de démarrage utilisateur
-- Guide de développement et de maintenance
+- [Accueil du wiki](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki) (ici)
+- [Guide de démarrage utilisateur](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-de-d%C3%A9marrage-utilisateur)
+- [Guide de développement et de maintenance](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-destin%C3%A9-aux-d%C3%A9veloppeurs)
 - [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link)
 
 ## Équipe du Projet
