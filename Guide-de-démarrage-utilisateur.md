@@ -48,7 +48,7 @@ Une fois lancé, un menu interactif vous guidera à travers les différentes fon
 Choisissez une option : 
 ```
 
-## Fonctionnalités Principales
+## Détail des Fonctionnalités Principales
 
 ### 1. **Recherche de Questions**
 
