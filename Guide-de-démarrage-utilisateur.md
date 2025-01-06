@@ -7,7 +7,6 @@ Ce guide vous accompagne pour démarrer avec l'utilitaire de gestion de tests é
 - [Guide de développement et de maintenance](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-destin%C3%A9-aux-d%C3%A9veloppeurs)
 - [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link)
 
-
 ## Prérequis
 Avant d'utiliser l'application, assurez-vous d'avoir installé :
 - **Node.js** : [Télécharger Node.js](https://nodejs.org/).
