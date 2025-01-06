@@ -4,25 +4,33 @@ Ce guide vous accompagne pour démarrer avec l'utilitaire de gestion de tests é
 
 
 ## Prérequis
+Avant d'utiliser l'application, assurez-vous d'avoir installé :
+- **Node.js** : [Télécharger Node.js](https://nodejs.org/).
+- **npm** : Gestionnaire de paquets Node.js.
 
-- **Node.js** : Assurez-vous que Node.js est installé sur votre machine.
-- **Dépendances** : Installez les dépendances avec la commande suivante dans le répertoire du projet :
-  ```bash
-  npm install
-  ```
-- **Dossier des examens** : Un répertoire `./examens` doit contenir un fichier GIFT qui est présent pour vous permettre de tester les fonctionnalités de l'application.
+## Installation
 
+Clonez le dépôt et installez les dépendances :
+```bash
+# Cloner le dépôt
+git clone https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24
 
-## Lancer l’Application
+# Accéder au répertoire
+cd GL02_MACHINE_A24
 
-Pour lancer l’utilitaire, utilisez la commande suivante :
+# Installer les dépendances
+npm install
+```
+Un répertoire `./examens` doit contenir un fichier GIFT qui est présent pour vous permettre de tester les fonctionnalités de l'application.
 
+## Utilisation
+
+Lancer l'application avec la commande :
 ```bash
 node main.js
 ```
 
-Une fois lancé, un menu interactif vous guidera à travers les différentes fonctionnalités. Il vous suffit d'indiquer le numéro de l'option que vous souhaitez utiliser. 
-
+Une fois lancé, un menu interactif vous guidera à travers les différentes fonctionnalités. Il vous suffit d'indiquer le numéro de l'option que vous souhaitez utiliser.
 ```
 --- Menu Principal ---
 1. Rechercher une question
@@ -36,15 +44,13 @@ Une fois lancé, un menu interactif vous guidera à travers les différentes fon
 Choisissez une option : 
 ```
 
+## Fonctionnalités Principales
 
----
+### 1. **Recherche et Visualisation de Questions**
 
-# Fonctionnalités Principales
-
-## 1. **Recherche et Visualisation de Questions**
-
-- Naviguez vers l’option "Rechercher une question" en indiquant 1. 
+- Accédez à "Rechercher une question" (option `1`).
 - Entrez des critères de recherche (en indiquant le numéro) de votre question tels que des mots-clés, des types de questions ou même afficher la liste de toutes les questions.
+
 ```
 Choisissez une option : 1
 
@@ -64,7 +70,6 @@ Entrez le numéro pour voir les détails ou 'exit' pour revenir : 1
 TRUE
 FALSE
 }
-
 ```
 
 - Visualisez les résultats et choisissez si vous voulez inclure la question dans votre examen en indiquant _oui_ ou _non_
@@ -75,9 +80,9 @@ Voulez-vous ajouter cette question à l'examen ? (oui/non) : oui
 Question ajoutée à l'examen !
 ```
 
-## 2. **Création d’un Fichier GIFT**
+### 2. **Création d’un Fichier GIFT**
 
-**Pré requis** : Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant : 
+**Pré requis :** Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant :
 ```
 --- Menu Principal ---
 1. Rechercher une question
@@ -93,20 +98,18 @@ Choisissez une option : 2
 Votre examen ne contient pas entre 15 et 20 questions, veuillez corriger cela. Actuellement : 2
 ```
 
-- Accédez à l’option "Créer un examen" en indiquant 2. La vérification de la conformité des données pour la création de l'examen se fait automatiquement.
-- Vous pouvez choisir le nom du fichier et la sauvegarde de l’examen au format GIFT dans le répertoire d’exportation ( le répertoire examens) est automatique. 
+- Accédez à l’option "Créer un examen" en indiquant `2`. La vérification de la conformité des données pour la création de l'examen se fait automatiquement.
+- Vous pouvez choisir le nom du fichier et la sauvegarde de l’examen au format GIFT dans le répertoire d’exportation ( le répertoire examens) est automatique.
 
 _Extrait d'une génération de fichier GIFT_
-
 <img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
 
-## 3. S'identifier 
+### 3. S'identifier
 
-- Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant 3. 
-- Complétez les champs avec les informations que vous souhaitez. Il faut faire attention à bien rentrer les données de manière valide, sous le bon format. 
+- Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant `3`.
+- Complétez les champs avec les informations que vous souhaitez. Il faut faire attention à bien rentrer les données de manière valide, sous le bon format.
 
-Exemple d'utilisation : 
-
+_Exemple d'utilisation_
 ```
 Choisissez une option : 3
 Entrez votre nom : Johnson
@@ -123,11 +126,11 @@ Entrez le chemin où sauvegarder la fiche contact (ex : ./contact.vcf) : ./conta
 La fiche contact a été générée avec succès.
 ```
 
-## 4. **Simulation d’Examen**
+### 4. **Simulation d’Examen**
 
-- Choisissez "Simuler la passation d’un examen" en indiquant 4.
-- Chargez un fichier GIFT en indiquant son chemin 
-- Répondez aux questions
+- Choisissez "Simuler la passation d’un examen" en indiquant `4`.
+- Chargez un fichier GIFT en indiquant son chemin.
+- Répondez aux questions.
 
 ```
 --- Menu Principal ---
@@ -164,7 +167,7 @@ Votre réponse : True
 
 - Consultez le bilan à la fin de la simulation.
 
-Par exemple, 
+_Par exemple_
 ```
 --- Bilan des réponses ---
 Bonnes réponses : 9
@@ -172,14 +175,13 @@ Mauvaises réponses : 6
 Score obtenu : 60.00%
 ```
 
-## 5. **Comparaison de Profils d’Examen**
+### 5. **Comparaison de Profils d’Examen**
 
-- Utilisez "Comparer le profil d’un examen".
+- Utilisez "Comparer le profil d’un examen" en choisissant l'option `5`.
 - Sélectionnez jusqu’à 3 fichiers de référence pour comparer les types de questions.
 - Visualisez un rapport et un graphique d’analyse.
 
 ```
-
 Choisissez une option : 5
 
 --- Comparer le profil d'un examen ---
@@ -199,22 +201,15 @@ L'examen sélectionné contient 1 correspondance de plus que la référence.
 Nombre de questions mot manquant identique.
 Nombre de questions numerique identique.
 Nombre de questions question ouverte identique.
-
 ```
 
+### 6. **Dresser le profil d'un examen**
 
-## 6. **Dresser le profil d'un examen**
-
-- Pour savoir la répartition des questions dans un examen ( vrai/faux, correspondances...) indiquez le n°6 sur le logiciel. 
-- Entrez le chemin de l'examen pour lequel vous voulez connaitre le profil. 
+- Pour savoir la répartition des questions dans un examen (vrai/faux, correspondances...), indiquez le n°`6` sur le logiciel.
+- Entrez le chemin de l'examen pour lequel vous voulez connaitre le profil.
 - Observez le résultat.
 
-_Exemple d'utilisation avec le fichier ./examens/exam2.gift_ 
-
+_Exemple d'utilisation avec le fichier `./examens/exam2.gift`_ 
 <img width="1010" alt="Capture d’écran 2024-12-26 à 18 54 11" src="https://github.com/user-attachments/assets/c6e7806f-8213-4a73-bd06-46a57d0a185a" />
 
-
 ---
-
-
-
