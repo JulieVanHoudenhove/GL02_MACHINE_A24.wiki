@@ -22,9 +22,9 @@ Le projet répond aux besoins exprimés par le SRYEM, dans le cadre de :
 
 ## Sommaire
 
-- Guide de démarrage utilisateur 
-- Guide de développement et de maintenance 
-- [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link) 
+- Guide de démarrage utilisateur
+- Guide de développement et de maintenance
+- [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link)
 
 ## Équipe du Projet
 
