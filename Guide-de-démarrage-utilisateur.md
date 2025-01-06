@@ -51,7 +51,7 @@ Choisissez une option :
 
 ## Fonctionnalités Principales
 
-### 1. **Recherche et Visualisation de Questions**
+### 1. **Recherche de Questions**
 
 - Accédez à "Rechercher une question" (option `1`).
 - Entrez des critères de recherche (en indiquant le numéro) de votre question tels que des mots-clés, des types de questions ou même afficher la liste de toutes les questions.
@@ -87,7 +87,7 @@ Question ajoutée à l'examen !
 
 ---
 
-### 2. **Création d’un Fichier GIFT**
+### 2. **Création d'Examens**
 
 **Pré requis :** Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant :
 ```
@@ -113,7 +113,7 @@ _Extrait d'une génération de fichier GIFT_
 
 ---
 
-### 3. S'identifier
+### 3. Identification
 
 - Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant `3`.
 - Complétez les champs avec les informations que vous souhaitez. Il faut faire attention à bien rentrer les données de manière valide, sous le bon format.
@@ -137,7 +137,7 @@ La fiche contact a été générée avec succès.
 
 ---
 
-### 4. **Simulation d’Examen**
+### 4. **Simulation d'Examens**
 
 - Choisissez "Simuler la passation d’un examen" en indiquant `4`.
 - Chargez un fichier GIFT en indiquant son chemin.
@@ -188,7 +188,7 @@ Score obtenu : 60.00%
 
 ---
 
-### 5. **Comparaison de Profils d’Examen**
+### 5. **Comparaison de Profils d’Examens**
 
 - Utilisez "Comparer le profil d’un examen" en choisissant l'option `5`.
 - Sélectionnez jusqu’à 3 fichiers de référence pour comparer les types de questions.
@@ -218,7 +218,7 @@ Nombre de questions question ouverte identique.
 
 ---
 
-### 6. **Dresser le profil d'un examen**
+### 6. **Dresser le Profil d'un Examen**
 
 - Pour savoir la répartition des questions dans un examen (vrai/faux, correspondances...), indiquez le n°`6` sur le logiciel.
 - Entrez le chemin de l'examen pour lequel vous voulez connaitre le profil.
