@@ -79,7 +79,7 @@ Voulez-vous ajouter cette question à l'examen ? (oui/non) : oui
 
 Question ajoutée à l'examen !
 ```
-
+---
 ### 2. **Création d’un Fichier GIFT**
 
 **Pré requis :** Votre examen doit contenir entre 15 et 20 questions sinon le fichier GIFT ne pourra pas être généré. Vous aurez le message suivant :
@@ -103,7 +103,7 @@ Votre examen ne contient pas entre 15 et 20 questions, veuillez corriger cela. A
 
 _Extrait d'une génération de fichier GIFT_
 <img width="1003" alt="Capture d’écran 2024-12-26 à 18 32 49" src="https://github.com/user-attachments/assets/10e1a7df-0a67-4273-b7ef-869ec38a0a19" />
-
+---
 ### 3. S'identifier
 
 - Accédez à l'option "S'identifier" pour générer un fichier au format VCard en indiquant `3`.
@@ -125,7 +125,7 @@ Entrez votre numéro de bureau : 2
 Entrez le chemin où sauvegarder la fiche contact (ex : ./contact.vcf) : ./contact.vcf
 La fiche contact a été générée avec succès.
 ```
-
+---
 ### 4. **Simulation d’Examen**
 
 - Choisissez "Simuler la passation d’un examen" en indiquant `4`.
@@ -174,7 +174,7 @@ Bonnes réponses : 9
 Mauvaises réponses : 6
 Score obtenu : 60.00%
 ```
-
+---
 ### 5. **Comparaison de Profils d’Examen**
 
 - Utilisez "Comparer le profil d’un examen" en choisissant l'option `5`.
@@ -202,7 +202,7 @@ Nombre de questions mot manquant identique.
 Nombre de questions numerique identique.
 Nombre de questions question ouverte identique.
 ```
-
+---
 ### 6. **Dresser le profil d'un examen**
 
 - Pour savoir la répartition des questions dans un examen (vrai/faux, correspondances...), indiquez le n°`6` sur le logiciel.
@@ -211,5 +211,4 @@ Nombre de questions question ouverte identique.
 
 _Exemple d'utilisation avec le fichier `./examens/exam2.gift`_ 
 <img width="1010" alt="Capture d’écran 2024-12-26 à 18 54 11" src="https://github.com/user-attachments/assets/c6e7806f-8213-4a73-bd06-46a57d0a185a" />
-
 ---
