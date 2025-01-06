@@ -1,4 +1,4 @@
-# Guide de Démarrage Utilisateur
+# Guide de démarrage utilisateur
 
 Ce guide vous accompagne pour démarrer avec l'utilitaire de gestion de tests éducatifs SRYEM. Vous y trouverez des exemples d'utilisation des principales fonctions offertes par le logiciel.
 
