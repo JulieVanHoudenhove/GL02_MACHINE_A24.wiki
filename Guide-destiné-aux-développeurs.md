@@ -4,7 +4,7 @@ Ce guide décrit l’organisation du code et propose des pistes d’évolution p
 
 - [Accueil du wiki](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki)
 - [Guide de démarrage utilisateur](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-de-d%C3%A9marrage-utilisateur)
-- [Guide de développement et de maintenance](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-destin%C3%A9-aux-d%C3%A9veloppeurs) (ici)
+- [Guide destiné aux développeurs](https://github.com/JulieVanHoudenhove/GL02_MACHINE_A24/wiki/Guide-destin%C3%A9-aux-d%C3%A9veloppeurs) (ici)
 - [Cahier de recette](https://drive.google.com/file/d/1OPVE2cyAf7u-UHy0ugzt3eqfyx78qwaW/view?usp=drive_link)
 
 ---
